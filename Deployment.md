@@ -5,7 +5,9 @@ Bij het deployen van de site moet er nog een webhook opgezet worden. Voorlopig i
 - manueel pullen van de git
 - requirements installeren (staan in `ldpdonza-management/requirements.txt`)
 - migreren (`python3 manage.py migrate`)
-- dan de Daphne-service herstarten (`sudo service daphne restart`)
+- statische files verzamelen in de static root
+- dan de Daphne-service herstarten (`sudo supervisorctl restart all`)
+
 
 Check ook dat het Redis-backend channel runt om de connectie met de websocket open te houden, via
 `docker container ls`, daar zou een redis container moeten runnen.
